@@ -1,28 +1,28 @@
 class Fishaudio < Formula
   desc "Command-line client for Fish Audio"
   homepage "https://fish.audio/"
-  version "0.5.6"
+  version "0.5.7"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/fishaudio/fish-audio-cli/releases/download/v0.5.6/fishaudio-v0.5.6-aarch64-apple-darwin.tar.gz"
-      sha256 "f0e432978670253a7314449a1d1cc66ef385329ebeef3bb493e6fc73703afec8"
+      url "https://github.com/fishaudio/fish-audio-cli/releases/download/v0.5.7/fishaudio-v0.5.7-aarch64-apple-darwin.tar.gz"
+      sha256 "a506780ed1634eeb64fe59a2bc8c968d707c7d025561a7611339026c9ed88c13"
     end
     on_intel do
-      url "https://github.com/fishaudio/fish-audio-cli/releases/download/v0.5.6/fishaudio-v0.5.6-x86_64-apple-darwin.tar.gz"
-      sha256 "36fed182c777732fa13ccc92f31c28fc210c8272afddc1d75ddaba7ed55f6f53"
+      url "https://github.com/fishaudio/fish-audio-cli/releases/download/v0.5.7/fishaudio-v0.5.7-x86_64-apple-darwin.tar.gz"
+      sha256 "37ea634bcbf987d7bec90507e841f0dbade198fcf5f46124178af20c839ab902"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/fishaudio/fish-audio-cli/releases/download/v0.5.6/fishaudio-v0.5.6-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "7981f9910e1d41a059d716b0193503a8db861d4d51181a556eda44c0dcd3e70f"
+      url "https://github.com/fishaudio/fish-audio-cli/releases/download/v0.5.7/fishaudio-v0.5.7-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "8c5a8e372ede0a1c7998c6602fcf1706b9f429ba3c8192f6631470859bd557bc"
     end
     on_intel do
-      url "https://github.com/fishaudio/fish-audio-cli/releases/download/v0.5.6/fishaudio-v0.5.6-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f92b8d084f787d4aabe47148ba2d4df1269204a616b8951a3352ce45e9e634ef"
+      url "https://github.com/fishaudio/fish-audio-cli/releases/download/v0.5.7/fishaudio-v0.5.7-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "05a1cad7abe02e4b6e6826e9fb2adb47ec6dba3e6ccc097c5c5abdf1a17ad2ba"
     end
   end
 
